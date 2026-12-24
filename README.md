@@ -4,7 +4,7 @@
 
 **Secure engineering. Intelligent solutions. Measurable results.**
 
-[Team Name] is a technology team specializing in web development, artificial
+[aionicvision] is a technology team specializing in web development, artificial
 intelligence and cybersecurity. We design, build and protect digital products,
 treating security, performance and maintainability as core requirements
 from the first line of code.
